@@ -1,0 +1,32 @@
+{"query": "What is the current status of my shipment?", "answer": "Track your order in purchase history."}
+{"query": "Can I give this item back?", "answer": "Request a return in purchase history."}
+{"query": "My account is locked and my password fails", "answer": "Reset your password on the login page."}
+{"query": "I need a tax receipt", "answer": "Download your invoice from billing settings."}
+{"query": "Can I switch to a different card?", "answer": "Update your card in payment settings."}
+{"query": "Can I disable automatic renewal?", "answer": "Cancel your subscription in plan settings."}
+{"query": "My home address has changed", "answer": "Edit your address in shipping settings."}
+{"query": "I want to talk to a real representative", "answer": "Contact an agent through live chat."}
+{"query": "Is my parcel on the way yet?", "answer": "Track your order in purchase history."}
+{"query": "My headphones arrived damaged. How can I return them?", "answer": "Request a return in purchase history."}
+{"query": "I have lost access to my account", "answer": "Reset your password on the login page."}
+{"query": "Where do I get proof of payment?", "answer": "Download your invoice from billing settings."}
+{"query": "My old card is no longer valid", "answer": "Update your card in payment settings."}
+{"query": "Where do I unsubscribe from this service?", "answer": "Cancel your subscription in plan settings."}
+{"query": "How do I change the zip code for delivery?", "answer": "Edit your address in shipping settings."}
+{"query": "Where can I find live customer support?", "answer": "Contact an agent through live chat."}
+{"query": "When should I expect my delivery?", "answer": "Track your order in purchase history."}
+{"query": "How can I return the wrong size?", "answer": "Request a return in purchase history."}
+{"query": "Where is the forgot password button?", "answer": "Reset your password on the login page."}
+{"query": "I need a copy of last month's invoice", "answer": "Download your invoice from billing settings."}
+{"query": "Where do I change the payment card?", "answer": "Update your card in payment settings."}
+{"query": "I no longer need my subscription", "answer": "Cancel your subscription in plan settings."}
+{"query": "How do I correct my shipping details?", "answer": "Edit your address in shipping settings."}
+{"query": "I need human assistance", "answer": "Contact an agent through live chat."}
+{"query": "How can I monitor shipping progress?", "answer": "Track your order in purchase history."}
+{"query": "I need to mail the product back", "answer": "Request a return in purchase history."}
+{"query": "I need help logging in again", "answer": "Reset your password on the login page."}
+{"query": "How can I print my receipt?", "answer": "Download your invoice from billing settings."}
+{"query": "How do I change billing card details?", "answer": "Update your card in payment settings."}
+{"query": "How do I stop my plan before renewal?", "answer": "Cancel your subscription in plan settings."}
+{"query": "Can I have orders sent to a new address?", "answer": "Edit your address in shipping settings."}
+{"query": "Can I speak with someone from customer care?", "answer": "Contact an agent through live chat."}

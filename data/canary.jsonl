@@ -1,0 +1,16 @@
+{"query": "I need the latest update on my package", "answer": "Track your order in purchase history."}
+{"query": "I would like a refund for a defective purchase", "answer": "Request a return in purchase history."}
+{"query": "I can't remember my password. What should I do?", "answer": "Reset your password on the login page."}
+{"query": "My accountant wants an invoice. How can I get it?", "answer": "Download your invoice from billing settings."}
+{"query": "The card you have expired yesterday. How do I replace it?", "answer": "Update your card in payment settings."}
+{"query": "How can I prevent my annual membership from renewing?", "answer": "Cancel your subscription in plan settings."}
+{"query": "I moved apartments. Where do I update my delivery address?", "answer": "Edit your address in shipping settings."}
+{"query": "How can I talk to someone other than a bot?", "answer": "Contact an agent through live chat."}
+{"query": "My box is two days late. Is it still on the way?", "answer": "Track your order in purchase history."}
+{"query": "This isn't what I ordered. Where do I send it back?", "answer": "Request a return in purchase history."}
+{"query": "Can you help me regain account access?", "answer": "Reset your password on the login page."}
+{"query": "Can I download receipts for earlier purchases?", "answer": "Download your invoice from billing settings."}
+{"query": "Can I pay with another credit card from now on?", "answer": "Update your card in payment settings."}
+{"query": "I want to leave the paid plan today", "answer": "Cancel your subscription in plan settings."}
+{"query": "The street name on my shipping address is wrong", "answer": "Edit your address in shipping settings."}
+{"query": "Please put me in touch with a human operator", "answer": "Contact an agent through live chat."}
