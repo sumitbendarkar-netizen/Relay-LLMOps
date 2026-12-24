@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/actions/workflows/pipeline.yml"><img alt="Training workflow" src="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/actions/workflows/pipeline.yml/badge.svg"></a>
   <a href="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/actions/workflows/pages.yml"><img alt="Pages deployment" src="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/actions/workflows/pages.yml/badge.svg"></a>
+  <a href="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/actions/workflows/container.yml"><img alt="FastAPI container" src="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/actions/workflows/container.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-08795c"></a>
 </p>
 

@@ -74,6 +74,8 @@ docker build -t relay-support .
 docker run --rm -p 127.0.0.1:7860:7860 relay-support
 ```
 
+The [container workflow](../.github/workflows/container.yml) builds the image on GitHub after successful training and after changes to the Docker packaging. It waits for the health endpoint, checks that whitespace-only input gets HTTP 422 and compares an actual response with a saved prediction. This is an independent verification job. The Pages deployment has its own browser test.
+
 The [Terraform module](../infra/main.tf) builds the same image with a local Docker daemon and binds to loopback. Run these commands with Terraform 1.5+ and an approved local checkpoint. Review the plan before applying. Use one of Docker or Terraform at a time on the same port.
 
 ```bash
