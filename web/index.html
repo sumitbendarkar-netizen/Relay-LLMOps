@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Follow a real FLAN-T5 fine-tuning run, compare MLflow trials and try the released model right in your browser."
+    />
+    <link rel="icon" href="logo.svg" />
+    <link
+      rel="preload"
+      href="geist.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Relay · LLMOps</title>
+  </head>
+  <body>
+    <header>
+      <div class="shell bar">
+        <a href="#overview" class="brand"
+          ><img src="logo.svg" alt="" width="35" />Relay</a
+        >
+        <nav aria-label="Main">
+          <a href="#overview"><i data-lucide="layout-grid"></i>Overview</a>
+          <a href="#experiments"
+            ><i data-lucide="flask-conical"></i>Experiments</a
+          >
+          <a href="#evaluation"
+            ><i data-lucide="chart-no-axes-combined"></i>Evaluation</a
+          >
+          <a href="#playground"
+            ><i data-lucide="square-terminal"></i>Playground</a
+          >
+        </nav>
+        <div class="links">
+          <a
+            href="https://github.com/sumitbendarkar-netizen/Relay-LLMOps/blob/main/docs/GUIDE.md"
+            target="_blank"
+            rel="noopener"
+            ><i data-lucide="book-open"></i>Guide</a
+          >
+          <a
+            class="github"
+            href="https://github.com/sumitbendarkar-netizen/Relay-LLMOps"
+            target="_blank"
+            rel="noopener"
+            ><i data-lucide="github"></i>GitHub<i
+              data-lucide="arrow-up-right"
+            ></i
+          ></a>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="shell" tabindex="-1"></main>
+    <noscript
+      >This dashboard needs JavaScript. The full evaluation is available in
+      <a href="report.json">report.json</a>.</noscript
+    >
+    <footer class="shell">
+      <span>Relay &nbsp; / &nbsp; LLMOps</span
+      ><a href="NOTICE.txt">Model &amp; licenses</a>
+    </footer>
+    <dialog id="dialog"></dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

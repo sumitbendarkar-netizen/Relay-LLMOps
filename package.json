@@ -1,0 +1,19 @@
+{
+  "name": "relay-llmops",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node web/build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.2.8",
+    "@huggingface/tokenizers": "0.3.0",
+    "lucide": "0.577.0",
+    "onnxruntime-web": "1.24.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "playwright-core": "1.58.2",
+    "prettier": "3.8.1"
+  }
+}
