@@ -8,7 +8,8 @@ from pathlib import Path
 import numpy as np
 import onnxruntime as ort
 import torch
-from onnxruntime.quantization import QuantType, quantize_dynamic
+import onnx
+from onnx import numpy_helper, helper
 
 from relay.model import load, prompt
 from relay.quality import decide, evaluate
@@ -56,12 +57,46 @@ def export(module, inputs, names, output, axes, name):
             output_names=[output],
             dynamic_axes=axes,
         )
-        quantize_dynamic(
-            str(fp),
-            str(WEB / f"{name}.onnx"),
-            weight_type=QuantType.QInt8,
-            op_types_to_quantize=["MatMul", "Gather"],
+        quantize_weights(fp, WEB / f"{name}.onnx")
+
+
+def quantize_weights(source, destination):
+    """INT8 storage with per-channel scales. Keep activations in float32.
+
+    Avoid dynamic activation quantization, which can saturate on some CPUs.
+    All dequantization nodes precede their consumers in the serialized graph.
+    """
+    model = onnx.load(source)
+    graph = model.graph
+    nodes = []
+    for weight in list(graph.initializer):
+        if (
+            len(weight.dims) != 2
+            or min(weight.dims) < 64
+            or weight.data_type != onnx.TensorProto.FLOAT
+        ):
+            continue
+        name = weight.name
+        data = numpy_helper.to_array(weight)
+        # Rows for embedding tables, columns for the linear projections.
+        axis = 0 if "embed_tokens" in name else 1
+        scale = np.maximum(np.max(np.abs(data), axis=1 - axis) / 127, 1e-10)
+        q = (
+            np.rint(data / np.expand_dims(scale, 1 - axis))
+            .clip(-127, 127)
+            .astype(np.int8)
         )
+        inputs = [name + suffix for suffix in (".int8", ".scale", ".zero")]
+        graph.initializer.remove(weight)
+        for a, key in zip(
+            [q, scale, np.zeros_like(scale, dtype=np.int8)], inputs, strict=True
+        ):
+            graph.initializer.append(numpy_helper.from_array(a, key))
+        nodes.append(helper.make_node("DequantizeLinear", inputs, [name], axis=axis))
+    for node in reversed(nodes):
+        graph.node.insert(0, node)
+    onnx.checker.check_model(model)
+    onnx.save(model, destination)
 
 
 def main():
