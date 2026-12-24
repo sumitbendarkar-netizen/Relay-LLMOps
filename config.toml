@@ -1,0 +1,17 @@
+[model]
+name = "google/flan-t5-small"
+revision = "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab"
+
+[training]
+seed = 42
+epochs = 6
+batch_size = 8
+learning_rates = [0.0003, 0.001]
+threads = 2
+
+[gates]
+bleu = 50
+rouge_l = 60
+accuracy = 50
+canary_accuracy = 50
+max_canary_drop = 0

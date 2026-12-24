@@ -1,0 +1,5 @@
+Relay LLMOps
+The browser and FastAPI models are fine-tuned derivatives of Google's
+FLAN-T5 Small (https://huggingface.co/google/flan-t5-small, Apache 2.0).
+The browser weights are additionally quantized to int8. The training and
+evaluation examples are fictional. This project is independent of Google.
