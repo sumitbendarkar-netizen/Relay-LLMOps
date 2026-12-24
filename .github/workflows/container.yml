@@ -1,0 +1,65 @@
+name: Verify API container
+on:
+  workflow_run:
+    workflows: ["Train and evaluate"]
+    branches: [main]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["Dockerfile", ".dockerignore", ".github/workflows/container.yml", "deploy/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  smoke:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Find an approved training run
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id="$(gh run list --workflow pipeline.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          [[ "$id" =~ ^[0-9]+$ ]]
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.release.outputs.id }}
+          name: fastapi-model
+          path: artifacts
+      - name: Build the FastAPI image
+        run: docker build -t relay-support:test .
+      - name: Check health, invalid input and live generation
+        run: |
+          docker run -d --name relay-api -p 127.0.0.1:7860:7860 relay-support:test
+          trap 'docker logs relay-api; docker stop relay-api' EXIT
+          curl --retry 24 --retry-all-errors --retry-delay 3 -fsS http://127.0.0.1:7860/health
+          python - <<'PY'
+          import json
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+          report = json.load(open("artifacts/report.json"))
+          def predict(query):
+              req = Request("http://127.0.0.1:7860/predict",
+                            data=json.dumps({"query":query}).encode(),
+                            headers={"Content-Type":"application/json"})
+              with urlopen(req, timeout=30) as result:
+                  return json.load(result)
+          try:
+              predict(" ")
+          except HTTPError as error:
+              assert error.code == 422
+          else:
+              raise AssertionError("Empty query should fail")
+          row = next(r for r in report["examples"] if r["correct"])
+          result = predict(row["query"])
+          print(row["query"], result)
+          assert result == {"answer":row["prediction"], "run":report["id"]}
+          PY

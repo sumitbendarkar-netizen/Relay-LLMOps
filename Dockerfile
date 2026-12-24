@@ -2,13 +2,11 @@ FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HF_HUB_OFFLINE=1
 WORKDIR /app
 COPY requirements-api.txt .
-RUN python -m pip install --no-cache-dir torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu \
+RUN useradd --create-home --uid 1000 relay \
+    && python -m pip install --no-cache-dir torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu \
     && python -m pip install --no-cache-dir -r requirements-api.txt
-RUN useradd --create-home --uid 1000 relay
-COPY --chown=relay:relay relay/ ./relay/
-COPY --chown=relay:relay artifacts/model ./artifacts/model
-COPY --chown=relay:relay artifacts/report.json ./artifacts/report.json
-COPY LICENSE NOTICE ./
+# The .dockerignore allowlist includes only inference code and the approved bundle.
+COPY --chown=relay:relay . .
 USER relay
 EXPOSE 7860
 HEALTHCHECK --interval=30s --timeout=5s --start-period=45s \
