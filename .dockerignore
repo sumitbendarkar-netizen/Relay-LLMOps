@@ -1,0 +1,15 @@
+**
+!requirements-api.txt
+!relay/
+relay/**
+!relay/__init__.py
+!relay/api.py
+!relay/model.py
+!relay/release.py
+!artifacts/
+artifacts/**
+!artifacts/report.json
+!artifacts/model/
+!artifacts/model/**
+!LICENSE
+!NOTICE

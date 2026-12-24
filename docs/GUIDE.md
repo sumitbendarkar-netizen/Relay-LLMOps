@@ -52,4 +52,3 @@ A single test answer changes accuracy by 3.125 percentage points. A single canar
 > I built a GitHub Actions pipeline that fine-tunes FLAN-T5 for a fictional support desk. I versioned four data splits, compared two learning rates in MLflow and selected the best validation checkpoint. The release has to pass test and canary checks twice, once for the Python model and again for compressed browser weights. Visitors can inspect errors and run the model on GitHub Pages. FastAPI serves the full model separately.
 
 To show a change without retraining during the demo, open an existing successful run, show the quality table and download the report. For a live demonstration, commit a new training question with a verified answer to `data/train.jsonl` on `main` and watch **Train and evaluate**. Keep validation, test and canary data independent.
-

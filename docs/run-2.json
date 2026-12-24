@@ -1,0 +1,1410 @@
+{
+  "id": "27f03eed50ec4f4a8854db5475579683",
+  "commit": "581b9598c290ac947b552c83d10e9758f9860ab6",
+  "number": "2",
+  "finished": "2026-12-24T16:37:49.850874+00:00",
+  "seconds": 97.0,
+  "model": {
+    "name": "google/flan-t5-small",
+    "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab"
+  },
+  "parameters": 76961152,
+  "training": {
+    "seed": 42,
+    "epochs": 6,
+    "batch_size": 8,
+    "learning_rates": [
+      0.0003,
+      0.001
+    ],
+    "threads": 2
+  },
+  "dataset": {
+    "splits": {
+      "train": {
+        "rows": 96,
+        "sha256": "a3be78f207fd2ee03f29929d4460de4df6808fde8861919363e45180d2f6a37e"
+      },
+      "validation": {
+        "rows": 16,
+        "sha256": "461e3c9795bf3980495784dcf6f8820e5feb79aa7804e9f7332d47ea16068d60"
+      },
+      "test": {
+        "rows": 32,
+        "sha256": "d39fca40fd73a5826d5a1b243b633f328c176de5f27bd8fca96c9a98c76e9958"
+      },
+      "canary": {
+        "rows": 16,
+        "sha256": "fed2892af1917bb26326651e986c381bcd6023f03b43b0eea43240b333c5cd8b"
+      }
+    },
+    "version": "eebc142b50d347297b8b6e0d3ae58dd535ec333b524fb7ff4f7b38a3c7ad28c1"
+  },
+  "trials": [
+    {
+      "name": "Trial 01",
+      "lr": 0.0003,
+      "run": "13f2de76e5784d0b8816bd3865c9eb36",
+      "loss": [
+        4.55992,
+        3.96692,
+        3.4527,
+        3.05918,
+        2.30595,
+        2.11046,
+        1.77326,
+        1.59531,
+        1.7139,
+        1.50186,
+        0.98526,
+        1.124,
+        1.0806,
+        0.50326,
+        0.80018,
+        0.8197,
+        0.60959,
+        0.35729,
+        0.5645,
+        0.43464,
+        0.36433,
+        0.26732,
+        0.47306,
+        0.39465,
+        0.32431,
+        0.29216,
+        0.3022,
+        0.19759,
+        0.28119,
+        0.24981,
+        0.19345,
+        0.20031,
+        0.18984,
+        0.12652,
+        0.20211,
+        0.12927,
+        0.2182,
+        0.12735,
+        0.11494,
+        0.11032,
+        0.0916,
+        0.07557,
+        0.09933,
+        0.15293,
+        0.0474,
+        0.11799,
+        0.10955,
+        0.06109,
+        0.06128,
+        0.06208,
+        0.06492,
+        0.19746,
+        0.01288,
+        0.11453,
+        0.03065,
+        0.07613,
+        0.04302,
+        0.04274,
+        0.06361,
+        0.03838,
+        0.10428,
+        0.0287,
+        0.01293,
+        0.05118,
+        0.03278,
+        0.04616,
+        0.09657,
+        0.06079,
+        0.02339,
+        0.0878,
+        0.02349,
+        0.01304
+      ],
+      "history": [
+        {
+          "bleu": 21.3476,
+          "rouge_l": 32.7324,
+          "accuracy": 12.5
+        },
+        {
+          "bleu": 69.8888,
+          "rouge_l": 72.6763,
+          "accuracy": 68.75
+        },
+        {
+          "bleu": 61.0668,
+          "rouge_l": 68.9263,
+          "accuracy": 56.25
+        },
+        {
+          "bleu": 93.904,
+          "rouge_l": 95.6731,
+          "accuracy": 93.75
+        },
+        {
+          "bleu": 100.0,
+          "rouge_l": 100.0,
+          "accuracy": 100
+        },
+        {
+          "bleu": 96.5231,
+          "rouge_l": 96.875,
+          "accuracy": 93.75
+        }
+      ]
+    },
+    {
+      "name": "Trial 02",
+      "lr": 0.001,
+      "run": "96ec79fcc42b48f28bbfcf79af0fd70a",
+      "loss": [
+        4.55992,
+        3.12774,
+        2.34053,
+        1.78534,
+        1.01386,
+        1.15813,
+        0.68497,
+        0.88544,
+        0.77272,
+        0.58323,
+        0.45413,
+        0.38521,
+        0.2748,
+        0.26615,
+        0.18767,
+        0.19148,
+        0.19703,
+        0.06745,
+        0.46974,
+        0.20592,
+        0.07371,
+        0.24977,
+        0.13884,
+        0.07513,
+        0.05218,
+        0.02275,
+        0.04135,
+        0.046,
+        0.02872,
+        0.04387,
+        0.13037,
+        0.11959,
+        0.0404,
+        0.03066,
+        0.04055,
+        0.03371,
+        0.01696,
+        0.0078,
+        0.00539,
+        0.00198,
+        0.00369,
+        0.00183,
+        0.01003,
+        0.00585,
+        0.00256,
+        0.00425,
+        0.00484,
+        0.00262,
+        0.00248,
+        0.00459,
+        0.00203,
+        0.01062,
+        0.00533,
+        0.01444,
+        0.0034,
+        0.03751,
+        0.00413,
+        0.0007,
+        0.00089,
+        0.00084,
+        0.02588,
+        0.0214,
+        0.00089,
+        0.00433,
+        0.00375,
+        0.00181,
+        0.00046,
+        0.00266,
+        0.00216,
+        0.00135,
+        0.00046,
+        0.00027
+      ],
+      "history": [
+        {
+          "bleu": 48.0032,
+          "rouge_l": 57.9327,
+          "accuracy": 37.5
+        },
+        {
+          "bleu": 91.7948,
+          "rouge_l": 91.6667,
+          "accuracy": 81.25
+        },
+        {
+          "bleu": 94.1134,
+          "rouge_l": 93.75,
+          "accuracy": 93.75
+        },
+        {
+          "bleu": 100.0,
+          "rouge_l": 100.0,
+          "accuracy": 100
+        },
+        {
+          "bleu": 94.1134,
+          "rouge_l": 93.75,
+          "accuracy": 93.75
+        },
+        {
+          "bleu": 94.1134,
+          "rouge_l": 93.75,
+          "accuracy": 93.75
+        }
+      ]
+    }
+  ],
+  "best": {
+    "index": 0,
+    "epoch": 5,
+    "validation": {
+      "bleu": 100.0,
+      "rouge_l": 100.0,
+      "accuracy": 100
+    }
+  },
+  "metrics": {
+    "bleu": 86.78,
+    "rouge_l": 90.0641,
+    "accuracy": 84.375
+  },
+  "baseline": {
+    "test": {
+      "bleu": 0.3936,
+      "rouge_l": 3.4807,
+      "accuracy": 0
+    },
+    "test_rows": [
+      {
+        "query": "What is the current status of my shipment?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "shipments are currently in the mail",
+        "correct": false,
+        "rouge_l": 16.6667
+      },
+      {
+        "query": "Can I give this item back?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Yes",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "My account is locked and my password fails",
+        "answer": "Reset your password on the login page.",
+        "prediction": "i have to use my account again",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I need a tax receipt",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "i need a tax receipt",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Can I switch to a different card?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "No",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Can I disable automatic renewal?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "No",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "My home address has changed",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "idk",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I want to talk to a real representative",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "I want to know if I can help you with this.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Is my parcel on the way yet?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "No, it is not yet.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "My headphones arrived damaged. How can I return them?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "I can't find them.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I have lost access to my account",
+        "answer": "Reset your password on the login page.",
+        "prediction": "I have lost access to my account",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Where do I get proof of payment?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "a bank",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "My old card is no longer valid",
+        "answer": "Update your card in payment settings.",
+        "prediction": "customer support",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Where do I unsubscribe from this service?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Where do I unsubscribe from this service?",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How do I change the zip code for delivery?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "if you don't have a phone number, you can use the phone number to change the delivery code.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Where can I find live customer support?",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "a sydney sydney",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "When should I expect my delivery?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "-Wednesday - Friday",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How can I return the wrong size?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "if you have a different size, you can return it to the nearest store.",
+        "correct": false,
+        "rouge_l": 20.0
+      },
+      {
+        "query": "Where is the forgot password button?",
+        "answer": "Reset your password on the login page.",
+        "prediction": "a microsoft store",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I need a copy of last month's invoice",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "i need a copy of last month's invoice",
+        "correct": false,
+        "rouge_l": 13.3333
+      },
+      {
+        "query": "Where do I change the payment card?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "a bank",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I no longer need my subscription",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "I have to cancel my subscription",
+        "correct": false,
+        "rouge_l": 33.3333
+      },
+      {
+        "query": "How do I correct my shipping details?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Use the e-mail address of the seller to send the email to the seller.",
+        "correct": false,
+        "rouge_l": 9.5238
+      },
+      {
+        "query": "I need human assistance",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "I need help with my car",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How can I monitor shipping progress?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Use a swab of a swab of a swab",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I need to mail the product back",
+        "answer": "Request a return in purchase history.",
+        "prediction": "I need to send the product back",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I need help logging in again",
+        "answer": "Reset your password on the login page.",
+        "prediction": "I need help logging in again",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How can I print my receipt?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Use a paper envelope.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How do I change billing card details?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Click on the \"Reset\" button on the top right corner of the card.",
+        "correct": false,
+        "rouge_l": 10.5263
+      },
+      {
+        "query": "How do I stop my plan before renewal?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "if you have a plan that is not a renewal, you can stop it by contacting the customer service",
+        "correct": false,
+        "rouge_l": 8.0
+      },
+      {
+        "query": "Can I have orders sent to a new address?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "No",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Can I speak with someone from customer care?",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Yes",
+        "correct": false,
+        "rouge_l": 0.0
+      }
+    ],
+    "canary": {
+      "bleu": 0.7082,
+      "rouge_l": 4.7531,
+      "accuracy": 0
+    },
+    "canary_rows": [
+      {
+        "query": "I need the latest update on my package",
+        "answer": "Track your order in purchase history.",
+        "prediction": "i need the latest update",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I would like a refund for a defective purchase",
+        "answer": "Request a return in purchase history.",
+        "prediction": "I would like a refund for a defective purchase",
+        "correct": false,
+        "rouge_l": 26.6667
+      },
+      {
+        "query": "I can't remember my password. What should I do?",
+        "answer": "Reset your password on the login page.",
+        "prediction": "I should go to the store and check the password.",
+        "correct": false,
+        "rouge_l": 11.7647
+      },
+      {
+        "query": "My accountant wants an invoice. How can I get it?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "if you want to get an invoice, you can",
+        "correct": false,
+        "rouge_l": 13.3333
+      },
+      {
+        "query": "The card you have expired yesterday. How do I replace it?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "if it is not expired, you can replace it with a new one.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How can I prevent my annual membership from renewing?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "if you have a membership, you can cancel it by contacting the membership office.",
+        "correct": false,
+        "rouge_l": 10.0
+      },
+      {
+        "query": "I moved apartments. Where do I update my delivery address?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "sydney",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How can I talk to someone other than a bot?",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Use a syncing keyboard to talk to someone else.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "My box is two days late. Is it still on the way?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "no",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "This isn't what I ordered. Where do I send it back?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "I'm sorry",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Can you help me regain account access?",
+        "answer": "Reset your password on the login page.",
+        "prediction": "No, I'm not sure.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Can I download receipts for earlier purchases?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "No",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Can I pay with another credit card from now on?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Yes",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "I want to leave the paid plan today",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "I want to leave the paid plan today",
+        "correct": false,
+        "rouge_l": 14.2857
+      },
+      {
+        "query": "The street name on my shipping address is wrong",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "idk",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "Please put me in touch with a human operator",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "customer service",
+        "correct": false,
+        "rouge_l": 0.0
+      }
+    ]
+  },
+  "examples": [
+    {
+      "query": "What is the current status of my shipment?",
+      "answer": "Track your order in purchase history.",
+      "prediction": "Track your order in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I give this item back?",
+      "answer": "Request a return in purchase history.",
+      "prediction": "Request a return in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "My account is locked and my password fails",
+      "answer": "Reset your password on the login page.",
+      "prediction": "Reset your password on the login page.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I need a tax receipt",
+      "answer": "Download your invoice from billing settings.",
+      "prediction": "Download your invoice from billing settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I switch to a different card?",
+      "answer": "Update your card in payment settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I disable automatic renewal?",
+      "answer": "Cancel your subscription in plan settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": false,
+      "rouge_l": 50.0
+    },
+    {
+      "query": "My home address has changed",
+      "answer": "Edit your address in shipping settings.",
+      "prediction": "Edit your address in shipping settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I want to talk to a real representative",
+      "answer": "Contact an agent through live chat.",
+      "prediction": "Contact an agent through live chat.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Is my parcel on the way yet?",
+      "answer": "Track your order in purchase history.",
+      "prediction": "Track your order in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "My headphones arrived damaged. How can I return them?",
+      "answer": "Request a return in purchase history.",
+      "prediction": "Request a return in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I have lost access to my account",
+      "answer": "Reset your password on the login page.",
+      "prediction": "Reset your password on the login page.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Where do I get proof of payment?",
+      "answer": "Download your invoice from billing settings.",
+      "prediction": "Download your invoice from billing settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "My old card is no longer valid",
+      "answer": "Update your card in payment settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Where do I unsubscribe from this service?",
+      "answer": "Cancel your subscription in plan settings.",
+      "prediction": "Cancel your subscription in plan settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "How do I change the zip code for delivery?",
+      "answer": "Edit your address in shipping settings.",
+      "prediction": "Edit your address in shipping settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Where can I find live customer support?",
+      "answer": "Contact an agent through live chat.",
+      "prediction": "Contact an agent through live chat.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "When should I expect my delivery?",
+      "answer": "Track your order in purchase history.",
+      "prediction": "Track your order in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "How can I return the wrong size?",
+      "answer": "Request a return in purchase history.",
+      "prediction": "Request a return in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Where is the forgot password button?",
+      "answer": "Reset your password on the login page.",
+      "prediction": "Reset your password on the login page.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I need a copy of last month's invoice",
+      "answer": "Download your invoice from billing settings.",
+      "prediction": "Download your invoice from billing settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Where do I change the payment card?",
+      "answer": "Update your card in payment settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I no longer need my subscription",
+      "answer": "Cancel your subscription in plan settings.",
+      "prediction": "Update your subscription in payment settings.",
+      "correct": false,
+      "rouge_l": 66.6667
+    },
+    {
+      "query": "How do I correct my shipping details?",
+      "answer": "Edit your address in shipping settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": false,
+      "rouge_l": 50.0
+    },
+    {
+      "query": "I need human assistance",
+      "answer": "Contact an agent through live chat.",
+      "prediction": "Request a return in purchase history.",
+      "correct": false,
+      "rouge_l": 0.0
+    },
+    {
+      "query": "How can I monitor shipping progress?",
+      "answer": "Track your order in purchase history.",
+      "prediction": "Track your order in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I need to mail the product back",
+      "answer": "Request a return in purchase history.",
+      "prediction": "Request a return in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I need help logging in again",
+      "answer": "Reset your password on the login page.",
+      "prediction": "Update your card in payment settings.",
+      "correct": false,
+      "rouge_l": 15.3846
+    },
+    {
+      "query": "How can I print my receipt?",
+      "answer": "Download your invoice from billing settings.",
+      "prediction": "Download your invoice from billing settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "How do I change billing card details?",
+      "answer": "Update your card in payment settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "How do I stop my plan before renewal?",
+      "answer": "Cancel your subscription in plan settings.",
+      "prediction": "Cancel your subscription in plan settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I have orders sent to a new address?",
+      "answer": "Edit your address in shipping settings.",
+      "prediction": "Edit your address in shipping settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I speak with someone from customer care?",
+      "answer": "Contact an agent through live chat.",
+      "prediction": "Contact an agent through live chat.",
+      "correct": true,
+      "rouge_l": 100.0
+    }
+  ],
+  "canary": {
+    "bleu": 89.5455,
+    "rouge_l": 92.7083,
+    "accuracy": 87.5
+  },
+  "probes": [
+    {
+      "query": "I need the latest update on my package",
+      "answer": "Track your order in purchase history.",
+      "prediction": "Update your card in payment settings.",
+      "correct": false,
+      "rouge_l": 33.3333
+    },
+    {
+      "query": "I would like a refund for a defective purchase",
+      "answer": "Request a return in purchase history.",
+      "prediction": "Request a return in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I can't remember my password. What should I do?",
+      "answer": "Reset your password on the login page.",
+      "prediction": "Reset your password on the login page.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "My accountant wants an invoice. How can I get it?",
+      "answer": "Download your invoice from billing settings.",
+      "prediction": "Download your invoice from billing settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "The card you have expired yesterday. How do I replace it?",
+      "answer": "Update your card in payment settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "How can I prevent my annual membership from renewing?",
+      "answer": "Cancel your subscription in plan settings.",
+      "prediction": "Cancel your subscription in plan settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I moved apartments. Where do I update my delivery address?",
+      "answer": "Edit your address in shipping settings.",
+      "prediction": "Edit your address in shipping settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "How can I talk to someone other than a bot?",
+      "answer": "Contact an agent through live chat.",
+      "prediction": "Contact an agent through live chat.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "My box is two days late. Is it still on the way?",
+      "answer": "Track your order in purchase history.",
+      "prediction": "Track your order in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "This isn't what I ordered. Where do I send it back?",
+      "answer": "Request a return in purchase history.",
+      "prediction": "Request a return in purchase history.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can you help me regain account access?",
+      "answer": "Reset your password on the login page.",
+      "prediction": "Reset your password on the login page.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I download receipts for earlier purchases?",
+      "answer": "Download your invoice from billing settings.",
+      "prediction": "Download your invoice from billing settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Can I pay with another credit card from now on?",
+      "answer": "Update your card in payment settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "I want to leave the paid plan today",
+      "answer": "Cancel your subscription in plan settings.",
+      "prediction": "Update your card in payment settings.",
+      "correct": false,
+      "rouge_l": 50.0
+    },
+    {
+      "query": "The street name on my shipping address is wrong",
+      "answer": "Edit your address in shipping settings.",
+      "prediction": "Edit your address in shipping settings.",
+      "correct": true,
+      "rouge_l": 100.0
+    },
+    {
+      "query": "Please put me in touch with a human operator",
+      "answer": "Contact an agent through live chat.",
+      "prediction": "Contact an agent through live chat.",
+      "correct": true,
+      "rouge_l": 100.0
+    }
+  ],
+  "decision": {
+    "passed": true,
+    "checks": [
+      {
+        "metric": "accuracy",
+        "value": 84.375,
+        "minimum": 50,
+        "pass": true
+      },
+      {
+        "metric": "bleu",
+        "value": 86.78,
+        "minimum": 50,
+        "pass": true
+      },
+      {
+        "metric": "rouge_l",
+        "value": 90.0641,
+        "minimum": 60,
+        "pass": true
+      },
+      {
+        "metric": "canary_accuracy",
+        "value": 87.5,
+        "minimum": 50,
+        "pass": true
+      },
+      {
+        "metric": "canary_delta",
+        "value": 87.5,
+        "minimum": 0,
+        "pass": true
+      }
+    ]
+  },
+  "files": {
+    "tokenizer.json": "dc856f1be037756d043c1557df9a075bb8658c03c26405ef78a9fc759521cc3e",
+    "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "tokenizer_config.json": "26c1243c486c113e7017520b95ef2e82a7fc64d2b79f857759b4d51de0fb8b70",
+    "config.json": "f8045e716db6684883b20b6274c39cf59e6e84c148542d33c6d01de7574b6b18",
+    "special_tokens_map.json": "7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2",
+    "generation_config.json": "8145d7eecabff8e16a9876617a6d52728e9b8fbe24c426e6bf9ebbd6bfb87737",
+    "model.safetensors": "cbae0366a538c6a38140083fcee453892b3e95e82d93b6587f28ab6f45565c46"
+  },
+  "browser": {
+    "bytes": 97243270,
+    "test": {
+      "bleu": 86.78,
+      "rouge_l": 90.0641,
+      "accuracy": 84.375
+    },
+    "examples": [
+      {
+        "query": "What is the current status of my shipment?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Track your order in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I give this item back?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Request a return in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "My account is locked and my password fails",
+        "answer": "Reset your password on the login page.",
+        "prediction": "Reset your password on the login page.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I need a tax receipt",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Download your invoice from billing settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I switch to a different card?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I disable automatic renewal?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": false,
+        "rouge_l": 50.0
+      },
+      {
+        "query": "My home address has changed",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Edit your address in shipping settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I want to talk to a real representative",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Contact an agent through live chat.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Is my parcel on the way yet?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Track your order in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "My headphones arrived damaged. How can I return them?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Request a return in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I have lost access to my account",
+        "answer": "Reset your password on the login page.",
+        "prediction": "Reset your password on the login page.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Where do I get proof of payment?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Download your invoice from billing settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "My old card is no longer valid",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Where do I unsubscribe from this service?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Cancel your subscription in plan settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "How do I change the zip code for delivery?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Edit your address in shipping settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Where can I find live customer support?",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Contact an agent through live chat.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "When should I expect my delivery?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Track your order in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "How can I return the wrong size?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Request a return in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Where is the forgot password button?",
+        "answer": "Reset your password on the login page.",
+        "prediction": "Reset your password on the login page.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I need a copy of last month's invoice",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Download your invoice from billing settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Where do I change the payment card?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I no longer need my subscription",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Update your subscription in payment settings.",
+        "correct": false,
+        "rouge_l": 66.6667
+      },
+      {
+        "query": "How do I correct my shipping details?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": false,
+        "rouge_l": 50.0
+      },
+      {
+        "query": "I need human assistance",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Request a return in purchase history.",
+        "correct": false,
+        "rouge_l": 0.0
+      },
+      {
+        "query": "How can I monitor shipping progress?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Track your order in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I need to mail the product back",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Request a return in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I need help logging in again",
+        "answer": "Reset your password on the login page.",
+        "prediction": "Update your card in payment settings.",
+        "correct": false,
+        "rouge_l": 15.3846
+      },
+      {
+        "query": "How can I print my receipt?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Download your invoice from billing settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "How do I change billing card details?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "How do I stop my plan before renewal?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Cancel your subscription in plan settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I have orders sent to a new address?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Edit your address in shipping settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I speak with someone from customer care?",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Contact an agent through live chat.",
+        "correct": true,
+        "rouge_l": 100.0
+      }
+    ],
+    "canary": {
+      "bleu": 89.5455,
+      "rouge_l": 92.7083,
+      "accuracy": 87.5
+    },
+    "probes": [
+      {
+        "query": "I need the latest update on my package",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Update your card in payment settings.",
+        "correct": false,
+        "rouge_l": 33.3333
+      },
+      {
+        "query": "I would like a refund for a defective purchase",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Request a return in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I can't remember my password. What should I do?",
+        "answer": "Reset your password on the login page.",
+        "prediction": "Reset your password on the login page.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "My accountant wants an invoice. How can I get it?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Download your invoice from billing settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "The card you have expired yesterday. How do I replace it?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "How can I prevent my annual membership from renewing?",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Cancel your subscription in plan settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I moved apartments. Where do I update my delivery address?",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Edit your address in shipping settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "How can I talk to someone other than a bot?",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Contact an agent through live chat.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "My box is two days late. Is it still on the way?",
+        "answer": "Track your order in purchase history.",
+        "prediction": "Track your order in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "This isn't what I ordered. Where do I send it back?",
+        "answer": "Request a return in purchase history.",
+        "prediction": "Request a return in purchase history.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can you help me regain account access?",
+        "answer": "Reset your password on the login page.",
+        "prediction": "Reset your password on the login page.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I download receipts for earlier purchases?",
+        "answer": "Download your invoice from billing settings.",
+        "prediction": "Download your invoice from billing settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Can I pay with another credit card from now on?",
+        "answer": "Update your card in payment settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "I want to leave the paid plan today",
+        "answer": "Cancel your subscription in plan settings.",
+        "prediction": "Update your card in payment settings.",
+        "correct": false,
+        "rouge_l": 50.0
+      },
+      {
+        "query": "The street name on my shipping address is wrong",
+        "answer": "Edit your address in shipping settings.",
+        "prediction": "Edit your address in shipping settings.",
+        "correct": true,
+        "rouge_l": 100.0
+      },
+      {
+        "query": "Please put me in touch with a human operator",
+        "answer": "Contact an agent through live chat.",
+        "prediction": "Contact an agent through live chat.",
+        "correct": true,
+        "rouge_l": 100.0
+      }
+    ],
+    "decision": {
+      "passed": true,
+      "checks": [
+        {
+          "metric": "accuracy",
+          "value": 84.375,
+          "minimum": 50,
+          "pass": true
+        },
+        {
+          "metric": "bleu",
+          "value": 86.78,
+          "minimum": 50,
+          "pass": true
+        },
+        {
+          "metric": "rouge_l",
+          "value": 90.0641,
+          "minimum": 60,
+          "pass": true
+        },
+        {
+          "metric": "canary_accuracy",
+          "value": 87.5,
+          "minimum": 50,
+          "pass": true
+        },
+        {
+          "metric": "canary_delta",
+          "value": 87.5,
+          "minimum": 0,
+          "pass": true
+        }
+      ]
+    }
+  }
+}
